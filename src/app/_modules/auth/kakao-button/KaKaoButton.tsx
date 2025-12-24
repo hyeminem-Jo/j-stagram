@@ -11,10 +11,10 @@ const KaKaoButton = () => {
       provider: 'kakao',
       options: {
         // 로컬 테스트
-        // redirectTo: 'http://localhost:3000/api/auth/callback',
-        redirectTo: process.env.NEXT_PUBLIC_VERCEL_URL
-          ? `${process.env.NEXT_PUBLIC_VERCEL_URL}api/auth/callback`
-          : 'http://localhost:3000/api/auth/callback',
+        redirectTo: 'http://localhost:3000/api/auth/callback',
+        // redirectTo: process.env.NEXT_PUBLIC_VERCEL_URL
+        //   ? `${process.env.NEXT_PUBLIC_VERCEL_URL}api/auth/callback`
+        //   : 'http://localhost:3000/api/auth/callback',
       },
     });
 
